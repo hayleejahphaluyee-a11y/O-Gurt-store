@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover delicious, refreshing yoghurt from O'Gurt. Goodness in Every Sip"
+    />
+    <title>O'Gurt | Goodness in Every Sip.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      Freshness delivered to your doorstep. Welcome to O'Gurt!
+    </div>
+
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#" class="logo">
+          <img
+            src="images\O'Gurt logo.png"
+            alt="O'Gurt - Goodness in Every Sip"/>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          arial-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cart-button" id="openCart">
+          <span>Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+
+    <div class="hero-content container">
+
+        <div class="hero-text">
+            <span class="eyebrow">FRESH. CREAMY. DELICIOUS.</span>
+
+            <h1>
+                A little goodness<br>
+                in every <span>sip.</span>
+            </h1>
+
+            <p>
+                Discover the creamy goodness of O'Gurt.
+                Delicious yoghurt made to bring a refreshing
+                moment to your everyday life.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">
+                    Explore Our Yoghurt
+                </a>
+
+                <a href="#about" class="text-link">
+                    Discover O'Gurt →
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span>♥</span> Made for your everyday enjoyment
+            </div>
+        </div>
+
+        <div class="hero-gallery">
+
+            <div class="gallery-main">
+                <img
+                    src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85"
+                    alt="Fresh yoghurt and berries">
+            </div>
+
+            <div class="gallery-top">
+                <img
+                    src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=600&q=85"
+                    alt="Fresh fruits">
+            </div>
+
+            <div class="gallery-bottom">
+                <img
+                    src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=85"
+                    alt="Creamy yoghurt dessert">
+            </div>
+
+            <div class="gallery-label">
+                <span>O'Gurt</span>
+                <strong>Goodness in Every Sip.</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+      <section class="benefits">
+        <div class="container benefits-grid">
+          <div class="benefit">
+            <span>✦</span>
+            <div>
+              <h3>Fresh & Delicious</h3>
+              <p>A refreshing treat for every day.</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <span>♡</span>
+            <div>
+              <h3>Made With Care</h3>
+              <p>Thoughtfully prepared for you.</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <span>✧</span>
+            <div>
+              <h3>Everyday Goodness</h3>
+              <p>A little joy in every serving</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop section-padding" id="shop">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">OUR COLLECTION</span>
+              <h2>Find your favourite.</h2>
+              <p>Explore the delicious world of O'Gurt.</p>
+            </div>
+          </div>
+
+          <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">
+        All Products
+    </button>
+
+    <button class="filter-btn" data-filter="fruit">
+        Fruit Flavours
+    </button>
+
+    <button class="filter-btn" data-filter="classic">
+        Classic
+    </button>
+
+    <button class="filter-btn" data-filter="special">
+        Special Blends
+    </button>
+</div>
+<div class="shop-toolbar">
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="productSearch"
+            placeholder="Search for your favourite yoghurt..."
+        >
+        <span>⌕</span>
+    </div>
+
+    <div class="sort-box">
+        <select id="sortProducts">
+            <option value="default">Sort Products</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="name">Name: A - Z</option>
+        </select>
+    </div>
+
+</div>
+
+<div class="product-grid" id="productGrid">
+
+    <!-- JavaScript will display products here -->
+
+</div>
+      </section>
+
+      <section class="promo">
+        <div class="container promo-content">
+          <div>
+            <span class="eyebrow">A BETTER WAY TO RESEARCH</span>
+            <h2>
+              Make every moment<br />
+              a little more delicious.
+            </h2>
+            <p>
+              Find your favourite O'Gurt flavour and enjoy a refreshing
+              experience.
+            </p>
+            <a href="#shop" class="btn btn-light">Shop Now</a>
+          </div>
+
+          <div class="promo-decoration">O'Gurt.</div>
+        </div>
+      </section>
+
+
+<!-- ABOUT O'GURT SECTION -->
+
+<section class="about-ogurt section-padding" id="about">
+
+    <div class="container about-container">
+
+        <!-- LEFT: IMAGE -->
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                alt="Fresh creamy yoghurt with fruits"
+                loading="lazy"
+            >
+
+            <div class="about-image-label">
+                <span>A little goodness</span>
+                <strong>In every sip.</strong>
+            </div>
+        </div>
+
+
+        <!-- RIGHT: CONTENT -->
+
+        <div class="about-content">
+
+            <span class="about-eyebrow">
+                GET TO KNOW US
+            </span>
+
+            <h2>
+                More than yoghurt.
+                <span>A little happiness in every sip.</span>
+            </h2>
+
+            <p class="about-intro">
+                O'Gurt, derived from Ogundiji Yoghurt,
+                was created with a simple idea: to make
+                every yoghurt experience enjoyable,
+                refreshing and memorable.
+            </p>
+
+            <p>
+                We believe that good food brings little
+                moments of happiness to everyday life.
+                From classic favourites to exciting
+                fruit-inspired blends, our goal is to
+                give yoghurt lovers something to look
+                forward to with every sip.
+            </p>
+
+            <div class="about-values">
+
+                <div class="about-value">
+                    <span>01</span>
+                    <div>
+                        <h4>Our Mission</h4>
+                        <p>
+                            Making delicious and enjoyable
+                            yoghurt accessible to everyone.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-value">
+                    <span>02</span>
+                    <div>
+                        <h4>Our Vision</h4>
+                        <p>
+                            Growing into a recognised
+                            yoghurt brand known for taste
+                            and creativity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-value">
+                    <span>03</span>
+                    <div>
+                        <h4>Our Values</h4>
+                        <p>
+                            Quality, creativity,
+                            consistency and customer
+                            satisfaction.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#shop" class="about-btn">
+                Explore Our Products →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CUSTOMER TESTIMONIALS -->
+
+<section class="testimonials section-padding" id="reviews">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">CUSTOMER LOVE</span>
+            <h2>Goodness worth sharing.</h2>
+            <p>Here's what our customers have to say about O'Gurt.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "O'Gurt has become my favourite yoghurt.
+                    It's creamy, delicious and perfect for breakfast."
+                </p>
+                <div class="customer-info">
+                    <div class="customer-avatar">A</div>
+                    <div>
+                        <h4>Amara O.</h4>
+                        <span>Yoghurt lover</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "I love the different flavours.
+                    The taste is amazing and I always look forward
+                    to having another bottle."
+                </p>
+                <div class="customer-info">
+                    <div class="customer-avatar">D</div>
+                    <div>
+                        <h4>Daniel K.</h4>
+                        <span>Regular customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "The perfect refreshing treat!
+                    O'Gurt is definitely something I would recommend."
+                </p>
+                <div class="customer-info">
+                    <div class="customer-avatar">S</div>
+                    <div>
+                        <h4>Sarah M.</h4>
+                        <span>Happy customer</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+      <section class="about section-padding" id="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=900&q=85"
+              alt="Yoghurt served with fresh fruits"
+            />
+          </div>
+
+          <div class="about-content">
+            <span class="eyebrow">THE 0'GURT EXPERIENCE</span>
+            <h2>Goodness in every sip.</h2>
+            <p>
+              At O'Gurt, we believe that enjoying something delicious should be
+              part of everyday life.
+            </p>
+            <p>
+              Our goal is to bring you a refreshing yoghurt experience with
+              flavours you'll love and moments worth enjoying.
+            </p>
+
+            <a href="#shop" class="text-link">Explore our collection →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter" id="contact">
+        <div class="container newsletter-content">
+          <span class="eyebrow">STAY IN THE LOOP</span>
+          <h2>A little O'Gurt in you inbox.</h2>
+          <p>Get updates about our products, offers and latest news.</p>
+
+          <form id="newsletterForm" class="newsletter-form">
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="Enter your email address"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="images\O'Gurt logo.png" alt="O'Gurt logo" />
+          <p>Goodness in Every Sip.</p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#shop">Our Products</a>
+          <a href="#about">About Us</a>
+        </div>
+
+        <div>
+          <h3>Help</h3>
+          <a href="#contact">Contact Us</a>
+          <a href="#shop">Shopping</a>
+        </div>
+
+        <div>
+          <h3>Connect</h3>
+          <a href="faluyielijah25@gmail.com">Email Us</a>
+          <a href="#contact">Stay Updated</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> O'Gurt. All rights reserved.</p>
+        <p>Goodness in Every Sip.</p>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button id="closeCart" aria-label="Close cart">×</button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items generated with JavaScript -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cartTotal">₦0</strong>
+        </div>
+
+        <p class="cart-disclaimer">
+          Delivery charges are calculated separately.
+        </p>
+
+        <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+          Proceed to Checkout
+        </button>
+      </div>
+    </aside>
+
+    <div class="checkout-modal" id="checkoutModal">
+      <div class="checkout-box">
+        <div class="checkout-heading">
+          <h2>Complete Your Order</h2>
+          <button id="closeCheckout" aria-label="Close checkout">×</button>
+        </div>
+
+        <form id="checkoutForm">
+          <label for="customerName">Full Name</label>
+          <input
+            type="text"
+            id="customerName"
+            required
+            placeholder="Your full name"
+          />
+
+          <label for="customerEmail">Email Address</label>
+          <input
+            type="email"
+            id="customerEmail"
+            required
+            placeholder="Your email"
+          />
+
+          <label for="customerPhone">Phone Number</label>
+          <input
+            type="tel"
+            id="customerPhone"
+            required
+            placeholder="Your phone number"
+          />
+
+          <label for="customerAddress">Delivery Address</label>
+          <textarea
+            id="customerAddress"
+            required
+            placeholder="Enter your delivery address"
+          ></textarea>
+
+          <div class="checkout-summary">
+            <span>Order Total</span>
+            <strong id="checkoutTotal">₦0</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary checkout-submit">
+            Place Order
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
